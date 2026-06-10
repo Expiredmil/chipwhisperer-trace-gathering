@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+
+# exclude compiled files
+objdir-*/
+simple-*
+
